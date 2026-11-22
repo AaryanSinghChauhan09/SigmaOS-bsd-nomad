@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-bsd-nomad Component Wiki
+# SigmaOS-bsd-nomad Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-bsd-nomad provides SigmaOS BSD Nomad - Portable BSD for live USB environments for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-bsd-nomad provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-bsd-nomad Abstraction
-- Fail-Fast on SigmaOS-bsd-nomad Initialization Errors
-- Deterministic SigmaOS-bsd-nomad Setup
-- Clear Abstraction Over SigmaOS-bsd-nomad APIs
-- Composition over Inheritance for SigmaOS-bsd-nomad extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-bsd-nomad Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-bsd-nomad Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-bsd-nomad Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-bsd-nomad APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-bsd-nomad extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-bsd-nomad follows a SigmaOS-bsd-nomad pattern:
+SigmaOS-bsd-nomad follows a SigmaOS-bsd-nomad pattern:
 - **SigmaOS-bsd-nomad Core**: Provides SigmaOS-bsd-nomad support, SigmaOS-bsd-nomad management, and SigmaOS-bsd-nomad tracking
 - **Management**: Supports SigmaOS-bsd-nomad management, SigmaOS-bsd-nomad configuration, and SigmaOS-bsd-nomad lifecycle
 - **Tracking**: Supports SigmaOS-bsd-nomad status, SigmaOS-bsd-nomad tracking, and SigmaOS-bsd-nomad lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-bsd-nomad follows a SigmaOS-bsd-nomad pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-bsd-nomad by given configuration
--  - Register a SigmaOS-bsd-nomad by given name
--  - Get SigmaOS-bsd-nomad status and SigmaOS-bsd-nomad availability
--  - Track SigmaOS-bsd-nomad management and SigmaOS-bsd-nomad tracking
+- Manage a SigmaOS-bsd-nomad by given configuration
+- Register a SigmaOS-bsd-nomad by given name
+- Get SigmaOS-bsd-nomad status and SigmaOS-bsd-nomad availability
+- Track SigmaOS-bsd-nomad management and SigmaOS-bsd-nomad tracking
 - Error types for SigmaOS-bsd-nomad failure scenarios or unsupported SigmaOS-bsd-nomad types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-bsd-nomad init, SigmaOS-bsd-nomad management)
 3. **Assert**: Verify the expected SigmaOS-bsd-nomad results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-bsd-nomad initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-bsd-nomad failure scenarios
 - Unit tests provided for SigmaOS-bsd-nomad management and configuration
