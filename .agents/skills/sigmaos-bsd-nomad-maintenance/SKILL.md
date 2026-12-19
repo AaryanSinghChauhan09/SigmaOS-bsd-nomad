@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-nomad-maintenance
-description: Maintain SigmaOS-bsd-nomad (system): SigmaOS BSD Nomad - Portable BSD for live USB environments
+description: "Maintain SigmaOS-bsd-nomad (system): SigmaOS BSD Nomad - Portable BSD for live USB environments"
 ---
 
 # SigmaOS-bsd-nomad Maintenance & Parity Skill
