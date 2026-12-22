@@ -3,7 +3,7 @@ name = "sigmaos_bsd_nomad"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS bsd-nomad component"
+description = "SigmaOS BSD Nomad - Portable BSD for live USB environments"
 
 [lib]
 name = "sigmaos_bsd_nomad"
