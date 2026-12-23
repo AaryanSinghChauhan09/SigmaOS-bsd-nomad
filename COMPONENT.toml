@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-bsd-nomad"
 description = "SigmaOS BSD Nomad - Portable BSD for live USB environments"
+language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 4
