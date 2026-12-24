@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-nomad` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-bsd-nomad` |
 | **Kebab** | `bsd-nomad` |
-| **Description** | SigmaOS BSD Nomad - Portable BSD for live USB environments |
+| **Description** | BSD Nomad - Portable BSD for live USB environments |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

@@ -1,6 +1,6 @@
 # SigmaOS-bsd-nomad Component Wiki
 
-SigmaOS BSD Nomad - Portable BSD for live USB environments
+BSD Nomad - Portable BSD for live USB environments
 
 ## Component contract
 

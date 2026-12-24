@@ -1,10 +1,10 @@
 # SigmaOS-bsd-nomad
 
-SigmaOS BSD Nomad - Portable BSD for live USB environments
+BSD Nomad - Portable BSD for live USB environments
 
 ## Overview
 
-`SigmaOS-bsd-nomad` — SigmaOS BSD Nomad - Portable BSD for live USB environments. It follows the fleet-wide
+`SigmaOS-bsd-nomad` — BSD Nomad - Portable BSD for live USB environments. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

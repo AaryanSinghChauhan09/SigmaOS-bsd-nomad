@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-bsd-nomad
-- **Description:** SigmaOS BSD Nomad - Portable BSD for live USB environments
+- **Description:** BSD Nomad - Portable BSD for live USB environments
 - **Implementation:** Rust — 1 source file(s), ~128 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

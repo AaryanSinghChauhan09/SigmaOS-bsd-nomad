@@ -1,6 +1,6 @@
 # SigmaOS-bsd-nomad
 
-- **Description:** SigmaOS BSD Nomad - Portable BSD for live USB environments
+- **Description:** BSD Nomad - Portable BSD for live USB environments
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected
